@@ -145,5 +145,6 @@
 - [Qiskit Documentation](https://github.com/Qiskit/documentation)
 - [Quantum Computing Playground](https://www.quantumplayground.net/#/home)
 - [The Quantum Game](https://quantumgame.io/)
+- [Pairfold (Hong–Ou–Mandel interference)](https://luyan3.github.io/pairfold/)
 - [QWorld](https://qworld.net/)
 
